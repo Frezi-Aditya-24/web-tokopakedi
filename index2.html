@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko PakBi</title>
+    <link rel="stylesheet" href="asset/css/bootstrap.min.css">
+    <style>
+    /* warna hijau Tokopedia */
+    .tokopedia-green {
+      color: #03ac0e !important;
+    }
+  </style>
+</head>
+<body class="container">
+    <header>
+    <nav class="navbar navbar-expand-lg bg-light">
+        <div class="container-fluid">
+          <h3 class="fw-bold tokopedia-green text-lowercase" href="#"><img src="asset/img/logo.png" alt="" width="30" height="36" class="d-inline-block align-text-top text-success">
+            tokoku
+          </h3>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <form class="d-flex mx-auto w-100" role="search">
+              <h5 class="fw-bold tokopedia-green text-lowercase ms-5 me-3 text-center mt-2">Kategori</h5>
+              <input class="form-control me-5 mt-1" type="search" placeholder="Cari di semua di tokoku" aria-label="Search">
+            </form>
+            <ul class="navbar-nav mb-2 mb-lg-0">
+                <li class="nav-item">
+                  <a class="nav-link " href="#" id="masuk">Masuk</a>
+                </li>
+              <li class="nav-item">
+                <a class="nav-link active bg-success rounded text-white p-2" aria-current="page" href="#">Daftar</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        </nav>
+    </header>
+    <p class="small mt-4 mb-4">Home > Komputer & LapTop > Ultrabook > <span class="text-success"><b><i> Asus Zenbook Pro DUO UX482 Touch i7 1165G7 14.0 FHD 8GB 512GB ssd W10 - SSD 1TB, 8 gb</i></b></span></p>
+      <!-- saya ingin membuat toko jual laptop,untuk gambar barang nya berada di kiri dan penjelasannya atau deskripsi berada di tengah,kemudian pada bagian kanan terdapat jumlah yang ingin di beli dan harga,kemudian ada tombol beli dan tombol masukkan ke keranjang,lalu ada tulisan stok dan keterangan barang yang ingin dibeli.dibagian tengah atas ada nama barang yang ingin di beli beserta harga nya,di bawahnya ada pilihan tipe barang yang mau di beli(tombol berwarna hijau untuk yang di pilih dan jika tidak di pilih warnanya putih tulisannya hijau) dan dibawahnya baru deskripsi barangnya.pada bagian kiri terdapat gambar barangnya(laptop),dan gambarnya ada 3,1 gambar besar berada di atas dan 3 gambar utama berada di bawah,saya ingin memanipulasi gambarnya,jika gambar utama di clik maka gambar yang besar di atas berubah sesuai gambar yang bawah.pada bagian kanan bisa di manipulasi juga,jika tombol + di klik maka jumlah barang yang ingin di beli bertambah 1,dan jika tombol - di klik maka jumlah barang yang ingin di beli berkurang 1,kemudian harga nya juga menyesuaikan dengan jumlah barang yang ingin di beli,jika jumlah barang yang ingin di beli 1 maka harga nya 10.000.000,dan jika jumlah barang yang ingin di beli 2 maka harga nya 20.000.000,dan seterusnya,jika tipe barang yang di pilih adalah tipe i7 maka harga nya 12.000.000,jika tipe barang yang di pilih adalah tipe i5 maka harga nya 10.000.000,jika tipe barang yang di pilih adalah tipe i3 maka harga nya 8.000.000,jika tipe barang yang di pilih adalah tipe amd maka harga nya 9.000.000,jika tipe barang yang di pilih adalah tipe ryzen maka harga nya 11.000.000, semuanya saling menyesuai kan satu sama lain.pilihan tipe laptop yang di tengah ada 5 yaitu i7,i5,i3,amd,ryzen, jika di klik i7 maka pada bagian kanan harga nya berubah menjadi 12.000.000,dan jika di klik i5 maka pada bagian kanan harga nya berubah menjadi 10.000.000,dan jika di klik i3 maka pada bagian kanan harga nya berubah menjadi 8.000.000,dan jika di klik amd maka pada bagian kanan harga nya berubah menjadi 9.000.000,dan jika di klik ryzen maka pada bagian kanan harga nya berubah menjadi 11.000.000. -->
+    
+    <main>
+        <div class="row">
+            <div class="col-4 ">
+                <img src="asset/img/laptop1.jpg" alt="laptop1" class="img-fluid mb-2" id="gambarUtama">
+                <div class="d-flex justify-content-between">
+                    <img src="asset/img/laptop1.jpg" alt="laptop1" class="img-fluid" style="width: 30%;" onclick="rubahGambar('asset/img/laptop1.jpg')">
+                    <img src="asset/img/laptop2.jpg" alt="laptop2" class="img-fluid" style="width: 30%;" onclick="rubahGambar('asset/img/laptop2.jpg')">
+                    <img src="asset/img/laptop3.jpg" alt="laptop3" class="img-fluid" style="width: 30%;" onclick="rubahGambar('asset/img/laptop3.jpg')">
+                </div>
+            </div>
+            <div class="col-4">
+                <h6> ASUS NB SLiM / SEMi SLiM Laptop ASUS ZENBOOK DUO TOUCH UX482EA i7 1165G7</h6>
+                <p>Terjual 1.6k</p>
+                <p>Rating : ⭐⭐⭐⭐⭐ (24)</p>
+                <h4 id="hargaLaptop">Harga: Rp 10.000.000</h4><hr>
+                <p>Pilih Tipe :</p>
+                <div class="btn  mb-3" role="group" aria-label="Tipe Laptop">
+                    <button type="button" class="btn btn-success ms-2" onclick="pilihTipe(this, 'i7', 12100000)" id="btnkiri">SSD 1 TB</button>
+                    <button type="button" class="btn btn-outline-success" onclick="pilihTipe(this, 'i5', 10000000)" id="btnkanan">SSD 512 GB</button>
+                </div>
+                <hr>
+                <p>Deskripsi singkat tentang laptop ini dan Spesifikasi.</p>
+                <p>Etalase: ASUS NB SLiM / SEMi SLiM Laptop <br>
+ASUS ZENBOOK DUO TOUCH UX482EA i7 1165G7 <br>
+<br>
+ASUS ZenBook Duo 14 UX482EA
+<br>Intel Evo Platform
+<br>Intel Core i7-1165G7,
+<br>14” FHD NanoEdge Touch Display,
+<br>VGA Intel Iris Xe Graphics
+<br>8GB / 16GB RAM DDR4,
+<br>512GB / 1TB PCIe SSD,
+<br>Innovative ScreenPad Plus,
+<br>Windows 10 upgrade able WINDOWS 11
+<br><br>
+KELENGKAPAN : <br>
+<br>UNIT
+<br>CHARGER
+<br>DUS
+<br>TAS LAPTOP
+
+NEW 100% Original
+Garansi Distributor @1Thn</p>
+            </div>
+            <div class="col-4 card">
+                <p class="mt-3"><b>Atur jumlah dan Catatan</b></p>
+                <h5 id="judul">SSD 1 TB</h5>
+                <h5>Jumlah:</h5>
+                <div class="input-group mb-3">
+                    <button class="btn btn-secondary" type="button" id="kurang" onclick="ubahJumlah(-1)">-</button>
+                    <input type="text" class="form-control text-center" id="jumlahBarang" value="1" readonly>
+                    <button class="btn btn-secondary" type="button" id="tambah" onclick="ubahJumlah(1)">+</button>
+                </div>
+                <h5 class="mt-3 small">Stok <span class="text-warning" id="stok">Tersedia: 5</span></h5>
+                <h5 id="totalHarga" class="small">Total Harga: Rp 10.000.000</h5>
+                <div class=" btn ">
+                    <button class="btn  w-40 " id="beli">Beli Langsung</button>
+                    <button class="btn btn-success w-40 ms-1">+ Keranjang</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    </main>
+        <hr>
+    <footer class="text-center mb-3">
+        &copy; 2024 tokoku. All rights reserved.
+    </footer>
+
+    <script src="asset/js/bootstrap.bundle.min.js"></script>
+    <script src="asset/js/jquery.js"></script>
+    <script>
+        let hargaDasar = 10000000;
+        let jumlah = 1;
+        let tipeTerpilih = 'i5';
+
+        function rubahGambar(src) {
+            document.getElementById('gambarUtama').src = src;
+            
+        }
+
+        function pilihTipe(button, tipe, harga) {
+            tipeTerpilih = tipe;
+            hargaDasar = harga;
+            document.getElementById('hargaLaptop').innerText = `Harga: Rp ${hargaDasar.toLocaleString()}`;
+            updateTotalHarga();
+
+            // Ubah tampilan tombol
+            const buttons = document.querySelectorAll('.btn-group .btn');
+            buttons.forEach(btn => btn.classList.replace('btn-success', 'btn-outline-success'));
+            button.classList.replace('btn-outline-success', 'btn-success');
+        }
+
+        function ubahJumlah(ubah) {
+            jumlah += ubah;
+            if (jumlah < 1) jumlah = 1; // Jumlah tidak boleh kurang dari 1
+            document.getElementById('jumlahBarang').value = jumlah;
+            updateTotalHarga();
+        }
+
+        function updateTotalHarga() {
+            const totalHarga = hargaDasar * jumlah;
+            document.getElementById('totalHarga').innerText = `Total Harga: Rp ${totalHarga.toLocaleString()}`;
+        }
+
+        $('#masuk').css({
+             'color': 'green',      
+      'border': '2px solid green',
+    'margin': '0 8px',
+      'border-radius': '6px',
+      'padding': '6px 10px',
+        })
+        $('#beli').css({
+             'color': 'green',      
+      'border': '2px solid green',
+    'margin': '0 5px',
+      'border-radius': '6px',
+        })
+
+   
+         $(document).ready(function(){
+    $("rubahgambar").click(function(){
+      let newSrc = $(this).attr("src");   // ambil src thumbnail
+      $("#gambarUtama").attr("src", newSrc); // ganti gambar besar
+    });
+  });
+
+
+        $('#gambarUtama').attr('src', 'asset/img/laptop1.jpg'); // Set gambar awal
+
+        // Mengatur harga awal
+        $('#hargaLaptop').text('Harga: Rp 10.000.000');
+        $('#totalHarga').text('Total Harga: Rp 10.000.000');
+
+$(document).ready(function(){
+      $("#btnkiri").click(function(){
+        $(this).removeClass("btn-outline-success").addClass("btn-success");
+        $("#btnkanan").removeClass("btn-success").addClass("btn-outline-success");
+        $("#judul").text("SSD 1 TB");
+      });
+
+      $("#btnkanan").click(function(){
+        $(this).removeClass("btn-outline-success").addClass("btn-success");
+        $("#btnkiri").removeClass("btn-success").addClass("btn-outline-success");
+          $("#judul").text("SSD 512 GB");
+      });
+    });
+
+    function ubahJumlah(ubah) {
+            jumlah += ubah;
+            if (jumlah < 1) jumlah = 1; // Jumlah tidak boleh kurang dari 1
+            if (jumlah > 5) jumlah = 5; // Jumlah tidak boleh lebih dari 5
+            document.getElementById('jumlahBarang').value = jumlah;
+            updateTotalHarga();
+        }
+
+
+    </script>
+</body>
+
